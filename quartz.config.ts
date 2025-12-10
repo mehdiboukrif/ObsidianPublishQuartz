@@ -14,7 +14,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "fr-FR",
-    baseUrl: "mehdiboukrif.github.io/ObsidianPublishQuartz",
+    baseUrl: "mehdiboukrif.github.io/quartz-garden",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
